@@ -9,4 +9,4 @@
 - Cookie banner restyled to match the site (same consent behaviour).
 
 ### Added
-- "Watch an evening" video (tap to play), at-a-glance facts, dietary chips, FAQ, footer links, skip link, canonical + structured data, new social-share image.
+- At-a-glance facts, dietary chips, FAQ, footer links, skip link, canonical + structured data, new social-share image.

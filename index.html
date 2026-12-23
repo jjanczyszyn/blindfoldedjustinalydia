@@ -124,19 +124,6 @@
   </div>
 </section>
 
-<section class="reel" aria-label="A glimpse of an evening">
-  <div class="reel-frame reveal">
-    <video id="reel" class="reel-video" muted loop playsinline preload="none" poster="assets/media/reel-poster.jpg" aria-label="Video: guests dining blindfolded by candlelight">
-      <source src="assets/media/evening-reel.mp4" type="video/mp4" />
-    </video>
-    <button class="reel-play" id="reel-play" type="button" aria-label="Play video of an evening">
-      <span class="play-icon" aria-hidden="true"></span>
-      <span class="play-label">Watch an evening</span>
-    </button>
-  </div>
-  <p class="reel-caption">A real evening, at a real table. Candlelight, slow music, no screens.</p>
-</section>
-
 <section id="journey" class="journey">
   <header class="section-head">
     <p class="eyebrow">The arc of the evening</p>
@@ -353,7 +340,7 @@
 </script>
 
 <script>
-  // Page behaviour: nav state, scroll reveals, reel playback, plan prefill.
+  // Page behaviour: nav state, scroll reveals, plan prefill.
   (function () {
     var nav = document.getElementById('nav');
     function onScroll() { nav.classList.toggle('scrolled', window.scrollY > 40); }
@@ -370,17 +357,6 @@
         es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
       }, { threshold: 0.12 });
       items.forEach(function (el) { io.observe(el); });
-    }
-
-    var reel = document.getElementById('reel'), btn = document.getElementById('reel-play');
-    if (reel && btn) {
-      btn.addEventListener('click', function () {
-        reel.preload = 'auto';
-        reel.play();
-        reel.controls = true;
-        btn.hidden = true;
-        if (typeof gtag === 'function') gtag('event', 'reel_play');
-      });
     }
 
     // Cards pre-select the evening type in the email.
