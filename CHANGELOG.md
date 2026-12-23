@@ -10,4 +10,3 @@
 
 ### Added
 - At-a-glance facts, dietary chips, FAQ, footer links, skip link, canonical + structured data, new social-share image.
-- Cuisine section shows a real dish from the dinner.
